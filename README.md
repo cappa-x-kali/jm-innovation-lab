@@ -1,2 +1,2 @@
-# jm-innovation-lab
-Site officiel JM Innovation Lab - Applications, logiciels et innovations technologiques.
+# JM Innovation Lab V2
+Ouvrir index.html pour prévisualiser. Pour GitHub Pages, créer un dépôt public, déposer tous les fichiers à sa racine, puis Settings > Pages > Deploy from a branch > main / (root). Vérifier l’adresse HTTPS fournie. Ne pas publier de secrets. Avant Google Play : confirmer les coordonnées, les liens et les politiques de confidentialité de chaque application. Les icônes de projets sont provisoires.
