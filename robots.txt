@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cappa-x-kali.github.io/jm-innovation-lab/sitemap.xml
