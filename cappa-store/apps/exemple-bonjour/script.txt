@@ -1,0 +1,7 @@
+# Exemple Bonjour - script CAPPA sur
+afficher Bonjour, capitaine !
+afficher Voici ton CAPPA en un coup d'oeil :
+version
+batterie
+heure
+afficher Tape aide pour les commandes.

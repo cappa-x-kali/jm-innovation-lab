@@ -1,0 +1,13 @@
+# Test des sons CAPPA
+afficher === Test des sons ===
+son
+afficher Balayage 220 a 1760 Hz :
+son test
+attendre 1500
+afficher Melodie CAPPA :
+melodie cappa
+attendre 2000
+afficher Melodie pirate :
+melodie pirate
+afficher Si tu n'entends rien : verifie
+afficher le volume dans Personnalisation.

@@ -1,0 +1,10 @@
+# Etat complet CAPPA (lecture seulement)
+afficher === Etat complet ===
+version
+batterie
+wifi
+sd
+interne
+heure
+son
+afficher Diagnostic termine.

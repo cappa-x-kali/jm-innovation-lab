@@ -1,0 +1,5 @@
+fond=06120B
+carte=0E2417
+accent=34D399
+secondaire=F2C14E
+muted=9DB8A6

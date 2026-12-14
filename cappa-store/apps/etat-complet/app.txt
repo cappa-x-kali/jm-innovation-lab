@@ -1,0 +1,4 @@
+nom=Etat complet
+description=Diagnostic complet et sur de l'appareil
+type=script
+fichier=script.txt

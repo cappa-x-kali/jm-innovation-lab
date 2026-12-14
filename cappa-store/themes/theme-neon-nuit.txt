@@ -1,0 +1,5 @@
+fond=0A0014
+carte=1A0A2E
+accent=FF00AA
+secondaire=00E5FF
+muted=9D8FB5

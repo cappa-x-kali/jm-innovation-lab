@@ -1,0 +1,4 @@
+nom=Verification
+description=Checklist atelier + controles reels
+type=script
+fichier=script.txt

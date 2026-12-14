@@ -1,0 +1,4 @@
+nom=Journal
+description=Journal de securite et etat rapide
+type=script
+fichier=script.txt

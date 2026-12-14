@@ -1,0 +1,4 @@
+nom=Test sons
+description=Test haut-parleur et melodies
+type=script
+fichier=script.txt

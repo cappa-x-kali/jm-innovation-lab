@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store CAPPA — JM Innovation Lab</title>
+<meta name="description" content="Catalogue de scripts, thèmes et sons sûrs pour CAPPA, le Flipper maison de JM Innovation Lab.">
+<style>
+  :root{--fond:#070b16;--carte:#101828;--carte2:#0b1220;--bord:#26324d;
+    --texte:#e8ecf4;--doux:#9fb0c9;--orange:#ff7a00;--cyan:#22d3ee;
+    --magenta:#ff00aa;--vert:#34d399}
+  *{box-sizing:border-box}
+  body{background:radial-gradient(900px 480px at 85% -10%,rgba(255,122,0,.16),transparent 60%),
+       radial-gradient(800px 460px at -10% 0,rgba(34,211,238,.13),transparent 55%),var(--fond);
+       color:var(--texte);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+       margin:0;padding:28px 18px 48px;line-height:1.55}
+  main{max-width:1020px;margin:auto}
+  header{text-align:center;padding:18px 0 8px}
+  .logo{font-size:44px;font-weight:900;letter-spacing:.5px;margin:0}
+  .logo .x{color:var(--orange)}
+  .sous{color:var(--doux);margin:6px auto 0;max-width:680px}
+  .badge{display:inline-block;border:1px solid var(--bord);background:var(--carte);
+         border-radius:999px;padding:4px 14px;font-size:13px;color:var(--cyan);margin-bottom:14px}
+  .avis{background:linear-gradient(180deg,var(--carte),var(--carte2));border:1px solid var(--bord);
+        border-left:4px solid var(--orange);border-radius:16px;padding:16px 20px;margin:22px 0}
+  .avis b{color:var(--orange)}
+  .outils{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 6px}
+  .filtre{background:var(--carte);color:var(--texte);border:1px solid var(--bord);
+          border-radius:999px;padding:8px 18px;cursor:pointer;font-size:15px}
+  .filtre.actif{background:var(--orange);border-color:var(--orange);color:#161006;font-weight:700}
+  .filtre:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  input[type=search]{flex:1;min-width:180px;background:var(--carte2);color:var(--texte);
+          border:1px solid var(--bord);border-radius:999px;padding:9px 18px;font-size:15px}
+  h2{color:var(--cyan);margin:30px 0 4px;font-size:22px}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin-top:14px}
+  .carte{background:linear-gradient(180deg,var(--carte),var(--carte2));border:1px solid var(--bord);
+         border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px;
+         box-shadow:0 10px 28px rgba(0,0,0,.35)}
+  .carte h3{margin:0;font-size:19px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px}
+  .meta span{border:1px solid var(--bord);border-radius:999px;padding:2px 10px;color:var(--doux)}
+  .meta .type{color:var(--cyan);border-color:rgba(34,211,238,.45)}
+  .meta .type.theme{color:var(--magenta);border-color:rgba(255,0,170,.45)}
+  .meta .type.son{color:var(--vert);border-color:rgba(52,211,153,.45)}
+  .desc{color:var(--doux);margin:0;flex:1}
+  .sha{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:var(--doux);
+       word-break:break-all;margin:0}
+  .carte a{color:var(--cyan);text-decoration:none;font-weight:600}
+  .carte a:hover{text-decoration:underline}
+  .etat{color:var(--doux);text-align:center;padding:34px 0}
+  footer{color:var(--doux);font-size:14px;text-align:center;margin-top:42px;
+         border-top:1px solid var(--bord);padding-top:20px}
+  footer a{color:var(--cyan)}
+  @media (max-width:560px){.logo{font-size:34px}body{padding:20px 12px 40px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="badge">JM Innovation Lab · catalogue officiel CAPPA</div>
+    <h1 class="logo">Store <span class="x">CAPPA</span></h1>
+    <p class="sous">Scripts, thèmes et sons <b>sûrs</b> pour CAPPA, le Flipper maison.
+    Aucune fonction d'attaque, aucun clonage, aucun binaire : seulement du texte
+    et des sons vérifiés par empreinte SHA-256 avant installation.</p>
+  </header>
+
+  <div class="avis">
+    <b>Présentation du catalogue.</b> L'installation se fait depuis l'appareil :
+    menu <b>Connexion PC/Android</b>, puis <b>Store CAPPA</b> dans la page web locale
+    (même Wi-Fi, code affiché à l'écran). CAPPA télécharge le fichier, vérifie sa
+    taille et son empreinte SHA-256, puis l'écrit sur la microSD dans
+    <code>/CAPPA/apps/</code>. Les scripts se lancent ensuite depuis le Terminal
+    (<code>lancer &lt;nom&gt;</code>) ou Apps &gt; Apps microSD.
+    Pour les <b>thèmes</b> et les <b>sons</b>, une étape de plus : déplace le fichier
+    installé vers <code>/CAPPA/themes/</code> ou <code>/CAPPA/sons/</code>
+    (page Fichiers de la WebUI ou lecteur de carte sur PC).
+    Les images de démarrage personnalisées depuis la microSD ne sont pas encore
+    prises en charge par le firmware : aucun pack d'images n'est donc offert ici.
+  </div>
+
+  <div class="outils" role="group" aria-label="Filtrer le catalogue">
+    <button class="filtre actif" data-cat="tout">Tout</button>
+    <button class="filtre" data-cat="Scripts">Scripts</button>
+    <button class="filtre" data-cat="Thèmes">Thèmes</button>
+    <button class="filtre" data-cat="Sons">Sons</button>
+    <input type="search" id="recherche" placeholder="Rechercher…" aria-label="Rechercher dans le catalogue">
+  </div>
+
+  <div id="contenu"><p class="etat">Chargement du catalogue…</p></div>
+
+  <footer>
+    Catalogue lu en direct depuis <a href="catalogue.json">catalogue.json</a> —
+    c'est le même fichier que CAPPA télécharge. Tests sur tes propres appareils seulement.
+  </footer>
+</main>
+<script>
+(function(){
+  var contenu=document.getElementById('contenu');
+  var recherche=document.getElementById('recherche');
+  var categorie='tout', apps=[];
+  function echap(s){var d=document.createElement('div');d.textContent=s==null?'':String(s);return d.innerHTML;}
+  function tailleLisible(n){
+    if(n>=1024) return (n/1024).toFixed(1).replace('.',',')+' Ko ('+n+' octets)';
+    return n+' octets';
+  }
+  function carte(a){
+    var total=a.taille+(a.taille2||0);
+    var liens='<a href="'+echap(a.chemin)+'">Voir le fichier</a>';
+    if(a.chemin2) liens+=' · <a href="'+echap(a.chemin2)+'">Voir le script</a>';
+    return '<article class="carte"><h3>'+echap(a.nom)+'</h3>'
+      +'<div class="meta"><span class="type '+echap(a.type)+'">'+echap(a.categorie||a.type)+'</span>'
+      +'<span>version '+echap(a.version||'1.0')+'</span>'
+      +'<span>'+tailleLisible(total)+'</span></div>'
+      +'<p class="desc">'+echap(a.description)+'</p>'
+      +'<p class="sha">SHA-256 : '+echap(a.sha256)+'</p>'
+      +'<div>'+liens+'</div></article>';
+  }
+  function afficher(){
+    var q=recherche.value.trim().toLowerCase();
+    var visibles=apps.filter(function(a){
+      return (categorie==='tout'||a.categorie===categorie)
+        &&(!q||(a.nom+' '+a.description+' '+a.id).toLowerCase().indexOf(q)>=0);
+    });
+    if(!visibles.length){contenu.innerHTML='<p class="etat">Rien ne correspond à cette recherche.</p>';return;}
+    var html='';
+    ['Scripts','Thèmes','Sons'].forEach(function(c){
+      var groupe=visibles.filter(function(a){return a.categorie===c;});
+      if(!groupe.length) return;
+      html+='<h2>'+echap(c)+' ('+groupe.length+')</h2><div class="grille">'
+            +groupe.map(carte).join('')+'</div>';
+    });
+    contenu.innerHTML=html;
+  }
+  document.querySelectorAll('.filtre').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.filtre').forEach(function(x){x.classList.remove('actif');});
+      b.classList.add('actif');categorie=b.dataset.cat;afficher();
+    });
+  });
+  recherche.addEventListener('input',afficher);
+  fetch('catalogue.json').then(function(r){
+    if(!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function(c){
+    apps=c.apps||[];afficher();
+  }).catch(function(){
+    contenu.innerHTML='<p class="etat">Catalogue injoignable pour le moment. '
+      +'Si tu viens de publier la page, attends une minute puis recharge.</p>';
+  });
+})();
+</script>
+</body>
+</html>

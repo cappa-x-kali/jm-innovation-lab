@@ -1,0 +1,5 @@
+fond=070B16
+carte=101828
+accent=FF7A00
+secondaire=22D3EE
+muted=9FB0C9

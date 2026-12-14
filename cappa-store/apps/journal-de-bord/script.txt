@@ -1,0 +1,6 @@
+# Journal de bord CAPPA
+afficher === Journal de bord ===
+heure
+batterie
+journal
+afficher Fin du journal. Bonne journee !

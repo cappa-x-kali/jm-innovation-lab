@@ -1,0 +1,13 @@
+# Verification atelier - tes propres appareils
+afficher === Verification atelier ===
+afficher 1. Surface degagee, pas de liquide
+afficher 2. Cables et connecteurs inspectes
+afficher 3. Batterie chargee (voir ci-dessous)
+batterie
+afficher 4. Carte microSD lisible ?
+sd
+afficher 5. Memoire interne :
+interne
+afficher 6. Puces I2C branchees :
+scan i2c
+afficher Verification terminee. Au travail !

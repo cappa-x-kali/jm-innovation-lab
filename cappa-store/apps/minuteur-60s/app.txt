@@ -1,0 +1,4 @@
+nom=Minuteur
+description=Minuteur 60 secondes, melodie de fin
+type=script
+fichier=script.txt

@@ -1,0 +1,13 @@
+# Aide-memoire urgences - a relire au calme
+afficher === En cas d'urgence ===
+afficher 1. Danger immediat : appelle le 911
+afficher 2. Donne ton adresse exacte, lentement
+afficher 3. Dis ce qui se passe, sans raccrocher
+afficher 4. Si tu peux, rends-toi visible
+afficher    (lumiere, porte ouverte, signal)
+afficher 5. Ne te mets pas en danger pour
+afficher    des objets : les personnes d'abord
+afficher Preparation : trousse de secours,
+afficher lampe, eau, medicaments, chargeurs.
+afficher Note tes numeros personnels dans
+afficher ton telephone, pas dans ce script.

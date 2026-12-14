@@ -1,0 +1,4 @@
+nom=Bonjour
+description=Script de demonstration du Store CAPPA
+type=script
+fichier=script.txt
