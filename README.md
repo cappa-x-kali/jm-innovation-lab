@@ -23,3 +23,14 @@ Mise à jour brouillon 2026-12-08 (Jean : « Chaque projet sa page ») :
 - index.html : bouton « Découvrir » ajouté sur chacune des 12 cartes, vers sa nouvelle page.
 - sitemap.xml : les 12 nouvelles pages ajoutées.
 - Aucun projet exclu ajouté : App Célibataires et Jeux 18+ restent absents.
+
+Mise à jour brouillon 2026-12-18 (mandat JM Innovation Lab : site tenu à jour, rien poussé sans approbation de Jean sur le changement précis) :
+- Statuts différenciés sur cartes et pages : PUBLIC (HVAC PRO REF), BÊTA-TEST (Atelier ESP 3D v22 web avec bouton Essayer vers le lien public vérifié, X-Survie maj 15 déc., Clean-X 4.2.0, Cappa-X Tools 2.4.1 installateur en préparation sans lien, X-Fire Commands 2.0, IPTV X-Pro style Aurum test Windows en attente, simulateur de vol v1, Compagnon de partie, Échanges de cartes), PROTOTYPE (Mode cinéma maison), EN PAUSE (Lya 1.2.2 « Mode Ambiant », aucune date annoncée), EN DÉVELOPPEMENT (les autres).
+- Firestick Remote renommée X-Fire Commands partout : x-fire-commands.html remplace firestick-remote.html (ancien fichier à supprimer du dépôt lors du push, sinon il reste en ligne). Fire OS seulement via ADB Wi-Fi, Vega OS sans ADB non compatible, non affiliée à Amazon, aucun lien de téléchargement.
+- 4 nouvelles cartes + pages : simulateur-vol.html, mode-cinema.html, compagnon-partie.html, echanges-cartes.html. Noms publics prudents pour les deux apps de jeu (non officielles, sans lien avec Epic Games / Scopely) : nom définitif à confirmer par Jean avant publication.
+- Nouvelle section « Journal du labo » datée sur l'index (8 au 17 déc. 2026) avec liens Facebook/Instagram des publications; visuels de présentation dits comme tels.
+- Section « Suivez le labo » conservée (Facebook + Instagram @_jean_marion_), contact jminnovationlab@gmail.com, sitemap.xml mis à jour (x-fire-commands + 4 nouvelles pages).
+- Mention d'un mode caché retirée de lya.html (ne doit jamais être annoncée publiquement).
+- mask.html et privacy-mask.html : toujours présents dans ce dossier et en ligne, suppression seulement sur confirmation explicite de Jean.
+- logo.webp et favicon.png ne sont pas dans ce dossier local : ils existent déjà sur le dépôt en ligne, ne pas les supprimer lors du push.
+- Aucun lien de téléchargement ou d'essai inventé : seuls HVAC PRO REF (https://hvac-pro-ref.expo.app/) et l'essai Atelier ESP 3D (lien public vérifié, variante UTM site) sont cliquables.
